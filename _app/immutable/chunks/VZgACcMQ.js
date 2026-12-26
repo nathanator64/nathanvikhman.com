@@ -1,0 +1,1 @@
+import{D as e,V as t,k as n,s as r,y as i,z as a}from"./DkOVO2n_.js";import"./BFKwgoNK.js";var o=n(`<a>LinkedIn</a>`),s=n(`<a></a> <!>`,1);function c(n){var c=s(),l=a(c);r(l,`href`,`mailto:nkvikhman@gmail.com`),l.textContent=`nkvikhman@gmail.com`;var u=t(l,2),d=t=>{var n=o();r(n,`href`,`https://www.linkedin.com/in/nathan-vikhman`),e(t,n)};i(u,e=>{e(d)}),e(n,c)}export{c as t};
