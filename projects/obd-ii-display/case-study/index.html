@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="index,follow" />
-    <meta http-equiv="content-security-policy" content="default-src 'self'; frame-src 'self' https://www.youtube-nocookie.com/embed/M4kBs2xCOVk; object-src 'none'; script-src 'self' 'sha256-oR8eDvfc57C2rgq5UrdNZpg2MxUVtlEL6Gk0KTimZr8='; style-src 'self' 'unsafe-inline'; base-uri 'none'">
+    <meta http-equiv="content-security-policy" content="default-src 'self'; frame-src 'self' https://www.youtube-nocookie.com/embed/M4kBs2xCOVk; object-src 'none'; script-src 'self' 'sha256-dwcXa1wGNtE7spokOvYyXOlJVY0GhnVdC+tJ2oQXz3c='; style-src 'self' 'unsafe-inline'; base-uri 'none'">
 		<link href="/_app/immutable/entry/start.4PQZeNl8.js" rel="modulepreload">
 		<link href="/_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/R788qrqa.js" rel="modulepreload">
@@ -13,13 +13,13 @@
 		<link href="/_app/immutable/chunks/DkOVO2n_.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/DGooo2Aq.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/DETjAPzq.js" rel="modulepreload">
-		<link href="/_app/immutable/entry/app.AOdRves1.js" rel="modulepreload">
+		<link href="/_app/immutable/entry/app.C2v4Yg_v.js" rel="modulepreload">
 		<link href="/_app/immutable/nodes/0.C0EITnVU.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/9eyQdgIi.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/WCy2eaCa.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/BFKwgoNK.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/VZgACcMQ.js" rel="modulepreload">
-		<link href="/_app/immutable/nodes/3.DPiVWTUq.js" rel="modulepreload">
+		<link href="/_app/immutable/nodes/3.BhWqOdF2.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/D8xK5LXA.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/DtIm6CMV.js" rel="modulepreload">
 		<!--1che0pd--><link rel="canonical" href="https://nathanvikhman.com/projects/obd-ii-display/case-study/"/> <!--[0--><meta name="description" content="Nathan Vikhman’s mechanical engineering portfolio at Colorado School of Mines, featuring Formula SAE, product development and experimental testing."/> <meta property="og:type" content="website"/> <meta property="og:site_name" content="Nathan Vikhman"/> <meta property="og:title" content="OBD-II Heads-Up Display · Technical Case Study · Nathan Vikhman | Mechanical Engineering Student"/> <meta property="og:description" content="Nathan Vikhman’s mechanical engineering portfolio at Colorado School of Mines, featuring Formula SAE, product development and experimental testing."/> <meta property="og:url" content="https://nathanvikhman.com/projects/obd-ii-display/case-study/"/> <meta property="og:image" content="https://nathanvikhman.com/hero-opening.webp"/> <meta property="og:image:alt" content="Formula SAE car on a cone-lined course"/> <meta name="twitter:card" content="summary_large_image"/> <meta name="twitter:title" content="OBD-II Heads-Up Display · Technical Case Study · Nathan Vikhman | Mechanical Engineering Student"/> <meta name="twitter:description" content="Nathan Vikhman’s mechanical engineering portfolio at Colorado School of Mines, featuring Formula SAE, product development and experimental testing."/> <meta name="twitter:image" content="https://nathanvikhman.com/hero-opening.webp"/><!--]--> <link rel="icon" href="/mark.svg"/><!----><title>OBD-II Heads-Up Display · Technical Case Study · Nathan Vikhman | Mechanical Engineering Student</title>
@@ -48,16 +48,16 @@
 			
 			<script>
 				{
-					__sveltekit_187q0y7 = {
+					__sveltekit_1v5jqna = {
 						base: "",
-						version: "606f08e17b1eaf60"
+						version: "4c4f929fe1caa99e"
 					};
 
 					const element = document.currentScript.parentElement;
 
 					import("/_app/immutable/entry/start.4PQZeNl8.js").then(async (kit) => {
-						kit.init(__sveltekit_187q0y7);
-						const app = await import("/_app/immutable/entry/app.AOdRves1.js");
+						kit.init(__sveltekit_1v5jqna);
+						const app = await import("/_app/immutable/entry/app.C2v4Yg_v.js");
 						kit.start(app, element, {
 							node_ids: [0, 3],
 							data: [null,(function(){let a="I used the OBD-II documentation to identify the vehicle speed and engine RPM requests. I configured the MCP2515 for 500 kbit/s CAN and used the Arduino library to issue each request through the diagnostic connector.";let b="During integration, speed and RPM appeared in each other’s display fields. I corrected the variable assignments in the loop. The firmware pauses for 20 ms before each request, parses the returned strings as integers and multiplies the speed value by 0.62 to convert km/h to mph.";let c="I used the ILI9486 documentation to select color codes and position text with pixel coordinates. At 10 mph, the cursor moves from x = 140 to x = 80 so the ones digit stays in place. Returning from three digits also requires clearing the old hundreds digit.";let d="Tracking the previous digit count let the loop clear obsolete characters selectively instead of redrawing the entire screen between CAN requests. I applied the same approach to the RPM field.";let e="I integrated the CAN acquisition loop with the display routines. The in-vehicle demonstration shows the TFT updating speed and engine RPM as the vehicle accelerates and slows.";return {type:"data",data:{records:[{kind:"projects",id:"obd-ii-display",title:"OBD-II Heads-Up Display",introduction:"I wrote the Arduino firmware. I used an MCP2515 CAN controller at 500 kbit/s to request speed and RPM through the OBD-II port, then drove an ILI9486 TFT over SPI.",executive:"Our dashboard prototype displays vehicle speed and engine RPM on a TFT screen using CAN data from the OBD-II port. I implemented the diagnostic requests, corrected the mapping between returned values and display fields, and programmed the TFT refresh logic. I adjusted cursor positions as digit counts changed so the readings stayed aligned.",related:["automated-coffee-grinder","beverage-can-bracket","derby","instrumented-scale"],opening:"standard",art:"hud-dashboard",path:"projects/obd-ii-display/case-study/",overview:"projects/obd-ii-display/",studyLabel:"Technical Case Study",blocks:[{type:"heading",text:"Vehicle Communication",anchor:"section-vehicle-communication"},{type:"paragraph",text:a,parts:[{text:a}]},{type:"image",text:"Dashboard installation during vehicle testing.",id:"dashboard",width:"wide",media:[{id:"hud-dashboard",src:"hud-dashboard.webp",ratio:1.7241379310344827,alt:"Dashboard prototype displaying speed and engine RPM"}],primary:"hud-dashboard",number:1},{type:"heading",text:"Mapping the Readings",anchor:"section-mapping-the-readings"},{type:"paragraph",text:b,parts:[{text:b}]},{type:"code",text:"  Canbus.ecu_req(VEHICLE_SPEED, bufferspd);\n  rpm = atoi(bufferspd);\n  delay(20);\n  Canbus.ecu_req(ENGINE_RPM, bufferrev);\n  mph = atoi(bufferrev) * 0.62;",label:"C++ · Vehicle data acquisition"},{type:"heading",text:"TFT Display Logic",anchor:"section-tft-display-logic"},{type:"paragraph",text:c,parts:[{text:c}]},{type:"code",text:"    else if (mph \u003C= 99 && mph >= 10){\n      if (spdLast == 3){\n      tft.setCursor(20, 40);\n      tft.print(\" \");\n      }\n      else{\n      }\n      tft.setCursor(80, 40);\n      tft.print(mph);\n      spdLast = 2;\n    }",label:"C++ · Two-digit speed update"},{type:"paragraph",text:d,parts:[{text:d}]},{type:"heading",text:"In-Vehicle Demonstration",anchor:"section-in-vehicle-demonstration"},{type:"paragraph",text:e,parts:[{text:e}]}]}]},uses:{params:["record"]}}}())],
